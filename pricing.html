@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pricing — SmartFileOrganizer</title>
+  <meta name="description" content="Buy a SmartFileOrganizer license through Polar. Try the Windows app free for 14 days first.">
+  <link rel="canonical" href="https://pythonphoenix.com/pricing.html">
+  <meta property="og:title" content="Pricing — SmartFileOrganizer">
+  <meta property="og:description" content="Buy a SmartFileOrganizer license through Polar. 14-day free trial available.">
+  <meta property="og:url" content="https://pythonphoenix.com/pricing.html">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo-link" href="index.html">
+        <img src="assets/logo.svg" alt="PythonPhoenix" width="220" height="36">
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="pricing.html" aria-current="page">Pricing</a></li>
+          <li><a href="download.html">Download</a></li>
+          <li><a class="button button-primary button-small" href="pricing.html">Buy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Pricing</h1>
+        <p class="lede">One SmartFileOrganizer license. Try the app free for 14 days before you buy.</p>
+      </div>
+    </section>
+
+    <div class="content-block">
+      <div class="container">
+        <article class="plan-card">
+          <h2>SmartFileOrganizer license</h2>
+          <p class="price">{{PRICE}}</p>
+          <p class="price-note">{{PRICE_NOTE}}</p>
+          <ul>
+            <li>Full version after the 14-day free trial</li>
+            <li>License key delivered by Polar</li>
+            <li>Windows desktop app that sorts Downloads and Desktop files into category folders</li>
+          </ul>
+          <!-- OWNER: in the Polar dashboard, add pythonphoenix.com (and www.pythonphoenix.com) to the allowed embed hosts, otherwise the overlay will not open and the button falls back to the normal link. -->
+          <a class="button button-primary" href="{{POLAR_CHECKOUT_LINK}}" data-polar-checkout data-polar-checkout-theme="light">Buy SmartFileOrganizer</a>
+          <script defer data-auto-init src="https://cdn.jsdelivr.net/npm/@polar-sh/checkout@0.6.2/dist/embed.global.js"></script>
+          <p class="note">Payments are processed by Polar, our merchant of record. See the <a href="refunds.html">refund policy</a> and <a href="terms.html">terms of service</a>.</p>
+        </article>
+        <p class="note">Prefer to try first? <a href="download.html">Download the 14-day free trial</a>.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+          <li><a href="refunds.html">Refunds</a></li>
+          <li><a href="download.html">Download</a></li>
+          <li><a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a></li>
+        </ul>
+      </nav>
+      <p>© 2026 PythonPhoenix</p>
+    </div>
+  </footer>
+</body>
+</html>

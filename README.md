@@ -20,8 +20,10 @@ The site is plain HTML and CSS. There is no build step, no npm install, and no p
 | `robots.txt` | Allows crawlers and points to the sitemap |
 | `sitemap.xml` | Lists the public pages |
 | `assets/style.css` | Site styles |
-| `assets/logo.svg` | Header logo |
-| `assets/favicon.svg` | Browser tab icon |
+| `assets/img/logo.png` | Header logo (official PythonPhoenix logo, transparent outside the circle) |
+| `favicon.ico, assets/img/favicon-32.png, assets/img/favicon-16.png` | Browser tab icons |
+| `apple-touch-icon.png` | Home-screen icon for iPhone/iPad |
+| `assets/img/og-image.png` | Preview image shown when a link is shared (Open Graph / Twitter) |
 | `assets/screenshots/` | Folder for product screenshots later |
 | `README.md` | This guide |
 

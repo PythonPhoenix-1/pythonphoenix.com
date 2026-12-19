@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-labelledby="faviconTitle">
+  <title id="faviconTitle">PythonPhoenix</title>
+  <rect width="32" height="32" rx="7" fill="#9a3412"/>
+  <g fill="none" stroke="#fff7ed" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 24c-5-1-9-5-10-11 4 2 7 2 10 0"/>
+    <path d="M16 24c5-1 9-5 10-11-4 2-7 2-10 0"/>
+    <path d="M16 22c-1.5-5-1-10 1.5-13.5 1 3.2 1 6.5 0 10"/>
+    <path d="M16 9.5c.8-2.2 2.4-3.8 4.6-4.6-.8 2.2-.8 3.8 0 5.4"/>
+  </g>
+</svg>

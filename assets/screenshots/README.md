@@ -1,6 +1,6 @@
 # Screenshots
 
-This folder is reserved for SmartFileOrganizer screenshots.
+This folder is reserved for Phoenix Sort screenshots.
 
 When images are ready, add files such as `screenshot-1.png` here, then replace the
 "Screenshots coming soon" placeholder on `index.html` with an `<img>` that includes

@@ -1,6 +1,6 @@
 # pythonphoenix.com
 
-This repository is the public marketing website for [pythonphoenix.com](https://pythonphoenix.com). It describes **SmartFileOrganizer**, a Windows desktop app from PythonPhoenix that watches folders and sorts files into category folders.
+This repository is the public marketing website for [pythonphoenix.com](https://pythonphoenix.com). It describes **Phoenix Sort**, a Windows desktop app from PythonPhoenix that watches folders and sorts files into category folders.
 
 The site is plain HTML and CSS. There is no build step, no npm install, and no paid hosting. After the owner merges to `main`, GitHub Pages can publish the files for free.
 
@@ -27,6 +27,17 @@ The site is plain HTML and CSS. There is no build step, no npm install, and no p
 | `assets/screenshots/` | Folder for product screenshots later |
 | `README.md` | This guide |
 
+## Confirmed values already filled in
+
+| Value | Where it appears |
+| --- | --- |
+| Price: `$19.99` | `pricing.html` |
+| Price note: one-time purchase for 2 PCs, all 1.x updates, 14-day free trial, no card required | `pricing.html` |
+| Polar Checkout Link | Buy button `href` on `pricing.html` |
+| Contact email: `support@pythonphoenix.com` | All pages (footer), plus FAQ and legal pages |
+| Refund window: 14 days | `refunds.html` |
+| Refund processing time: 5-10 business days | `refunds.html` |
+
 ## Placeholders the owner must fill in
 
 Unknown values are written as double-brace tokens. To find every one, search the repository for `{{`.
@@ -35,21 +46,15 @@ Do not put secrets, API keys, Polar organization IDs, benefit IDs, license keys,
 
 | Placeholder | Used on | What to put there |
 | --- | --- | --- |
-| `{{PRICE}}` | `pricing.html` | The license price, for example a currency amount the owner has decided |
-| `{{PRICE_NOTE}}` | `pricing.html` | How the price is charged, for example `one-time` or `per year` |
-| `{{POLAR_CHECKOUT_LINK}}` | `pricing.html` | The Polar Checkout Link URL used as the Buy button `href` |
 | `{{DOWNLOAD_URL}}` | `download.html` | The installer download URL. Until this is replaced, the page shows “Download coming soon” |
-| `{{APP_VERSION}}` | `download.html` | The current SmartFileOrganizer version |
+| `{{APP_VERSION}}` | `download.html` | The current Phoenix Sort version |
 | `{{SYSTEM_REQUIREMENTS}}` | `download.html` | Extra requirements, such as the minimum Windows version. Do not guess |
-| `{{CONTACT_EMAIL}}` | All pages (footer), plus FAQ, legal pages, and README notes | Support email. A common choice is `support@pythonphoenix.com` |
 | `{{BUSINESS_ADDRESS}}` | `privacy.html` | Optional business address, or a short note that none is published |
 | `{{LEGAL_LAST_UPDATED}}` | `privacy.html`, `terms.html`, `refunds.html` | The date the legal pages were last reviewed |
 | `{{LICENSE_TERMS}}` | `terms.html` | License grant details: number of devices, personal and/or commercial use |
 | `{{LIABILITY_NOTE}}` | `terms.html` | Warranty disclaimer and limitation of liability, after legal review |
 | `{{GOVERNING_LAW}}` | `terms.html` | Governing law and venue, after legal review |
 | `{{PRIVACY_RIGHTS_NOTE}}` | `privacy.html` | Privacy rights that apply to visitors and customers |
-| `{{REFUND_WINDOW_DAYS}}` | `refunds.html` | Number of days in the refund window |
-| `{{REFUND_PROCESSING_TIME}}` | `refunds.html` | How long a refund usually takes |
 
 `CNAME`, `robots.txt`, and `sitemap.xml` must not contain placeholders.
 

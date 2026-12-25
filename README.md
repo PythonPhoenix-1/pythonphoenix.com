@@ -1,6 +1,6 @@
 # pythonphoenix.com
 
-This repository is the public marketing website for [pythonphoenix.com](https://pythonphoenix.com). It describes **Phoenix Sort**, a Windows desktop app from PythonPhoenix that watches folders and sorts files into category folders.
+This repository is the public marketing website for [pythonphoenix.com](https://pythonphoenix.com). It describes **Phoenix Sort**, a Windows desktop app from Phoenix Rocketworks that watches folders and sorts files into category folders.
 
 The site is plain HTML and CSS. There is no build step, no npm install, and no paid hosting. After the owner merges to `main`, GitHub Pages can publish the files for free.
 
@@ -20,10 +20,12 @@ The site is plain HTML and CSS. There is no build step, no npm install, and no p
 | `robots.txt` | Allows crawlers and points to the sitemap |
 | `sitemap.xml` | Lists the public pages |
 | `assets/style.css` | Site styles |
-| `assets/img/logo.png` | Header logo (official PythonPhoenix logo, transparent outside the circle) |
-| `favicon.ico, assets/img/favicon-32.png, assets/img/favicon-16.png` | Browser tab icons |
-| `apple-touch-icon.png` | Home-screen icon for iPhone/iPad |
+| `assets/img/logo.png`, `assets/img/logo-256.png` | Detailed Phoenix Rocketworks logo for the home-page hero (512 and 256 PNG) |
+| `assets/img/icon-128.png` | Flat phoenix-and-rocket icon used in the header at 44 px |
+| `favicon.ico, assets/img/favicon-32.png, assets/img/favicon-16.png` | Browser tab icons, made from the flat icon |
+| `apple-touch-icon.png` | Home-screen icon for iPhone/iPad, made from the flat icon |
 | `assets/img/og-image.png` | Preview image shown when a link is shared (Open Graph / Twitter) |
+| `assets/brand/` | Source logo, icon, and X avatar files |
 | `assets/screenshots/` | Folder for product screenshots later |
 | `README.md` | This guide |
 
@@ -34,7 +36,7 @@ The site is plain HTML and CSS. There is no build step, no npm install, and no p
 | Price: `$19.99` | `pricing.html` |
 | Price note: one-time purchase for 2 PCs, all 1.x updates, 14-day free trial, no card required | `pricing.html` |
 | Polar Checkout Link | Buy button `href` on `pricing.html` |
-| Contact email: `support@pythonphoenix.com` | All pages (footer), plus FAQ and legal pages |
+| Contact email: `support@phoenixrocketworks.com` | All pages (footer), plus FAQ and legal pages |
 | Refund window: 14 days | `refunds.html` |
 | Refund processing time: 5-10 business days | `refunds.html` |
 
